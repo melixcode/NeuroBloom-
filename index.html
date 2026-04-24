@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroBloom – Speaking is now a game.</title>
+
+  <!-- Google Fonts: Nunito (friendly/rounded) + Sora (modern display) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🌸</span>
+        <span class="logo-text">Neuro<span class="logo-accent">Bloom</span></span>
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#games"    class="nav-link">Games</a></li>
+        <li><a href="#neurobot" class="nav-link">NeuroBot</a></li>
+        <li><a href="#team"     class="nav-link">Team</a></li>
+        <li><a href="#contact"  class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+
+    <!-- Decorative floating blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-container">
+
+      <!-- Text content -->
+      <div class="hero-text fade-up">
+        <div class="hero-badge">✨ AI-Powered Speech Therapy</div>
+        <h1 class="hero-headline">
+          Speaking is<br />
+          <span class="gradient-text">now a game.</span>
+        </h1>
+        <p class="hero-sub">
+          NeuroBloom turns speech therapy into joyful adventures.<br />
+          Designed for children with Childhood Apraxia of Speech,<br />
+          powered by AI — and a little bit of magic.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact"  class="btn btn-primary">Get Started Free</a>
+          <a href="#features" class="btn btn-ghost">Explore Features ↓</a>
+        </div>
+
+        <!-- Trust badges -->
+        <div class="hero-trust">
+          <span>🏆 Clinically Inspired</span>
+          <span>🎮 Game-Based Learning</span>
+          <span>👨‍👩‍👧 Parent-Friendly</span>
+        </div>
+      </div>
+
+      <!-- NeuroBot animated character -->
+      <div class="hero-bot fade-up-delay">
+        <div class="bot-wrap">
+          <!-- Bot body -->
+          <div class="bot" id="heroBot">
+            <div class="bot-head">
+              <div class="bot-eyes">
+                <div class="bot-eye"><div class="bot-pupil"></div></div>
+                <div class="bot-eye"><div class="bot-pupil"></div></div>
+              </div>
+              <div class="bot-mouth"></div>
+              <div class="bot-antenna">
+                <div class="bot-antenna-ball"></div>
+              </div>
+            </div>
+            <div class="bot-body">
+              <div class="bot-heart">💙</div>
+              <div class="bot-arms">
+                <div class="bot-arm bot-arm-left"></div>
+                <div class="bot-arm bot-arm-right"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Speech bubble -->
+          <div class="bot-bubble" id="botBubble">
+            Hi! I'm NeuroBot 👋<br />Ready to play?
+          </div>
+        </div>
+
+        <!-- Stats floating cards -->
+        <div class="stat-card stat-card-1">
+          <span class="stat-num">10k+</span>
+          <span class="stat-label">Kids helped</span>
+        </div>
+        <div class="stat-card stat-card-2">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Parent satisfaction</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Wave divider -->
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <div class="section-tag">Understanding the Challenge</div>
+      <h2 class="section-title">What is <span class="gradient-text">Speech Apraxia</span>?</h2>
+
+      <div class="about-grid">
+
+        <!-- Card: What is it -->
+        <div class="about-card fade-up">
+          <div class="about-icon">🧠</div>
+          <h3>Childhood Apraxia of Speech</h3>
+          <p>
+            CAS is a neurological speech disorder where children know what they want to say,
+            but their brain struggles to coordinate the muscle movements needed to produce clear speech.
+            It affects approximately 1–2 children per 1,000.
+          </p>
+        </div>
+
+        <!-- Card: Challenges -->
+        <div class="about-card fade-up" style="--delay: 0.15s">
+          <div class="about-icon">💬</div>
+          <h3>The Daily Struggle</h3>
+          <p>
+            Children with CAS often feel frustrated when words don't come out as intended.
+            Traditional therapy can feel repetitive and discouraging — especially for young children
+            who need motivation and positive reinforcement to stay engaged.
+          </p>
+        </div>
+
+        <!-- Card: Solution -->
+        <div class="about-card about-card-highlight fade-up" style="--delay: 0.3s">
+          <div class="about-icon">🌸</div>
+          <h3>How NeuroBloom Helps</h3>
+          <p>
+            NeuroBloom transforms evidence-based speech therapy into interactive games.
+            Our AI companion NeuroBot guides each child through personalized exercises,
+            celebrating every win and gently adapting to their unique pace.
+          </p>
+          <a href="#features" class="btn-inline">See how it works →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="features section" id="features">
+    <div class="container">
+
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Everything a child <span class="gradient-text">needs to thrive</span></h2>
+
+      <div class="features-grid">
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon-wrap" style="--icon-color: #6366f1">
+            <span>🎯</span>
+          </div>
+          <h3>Personalized Exercises</h3>
+          <p>
+            Our AI engine builds a unique learning path for every child based on their
+            speech profile, age, and progress — no two journeys are the same.
+          </p>
+        </div>
+
+        <div class="feature-card fade-up" style="--delay: 0.1s">
+          <div class="feature-icon-wrap" style="--icon-color: #ec4899">
+            <span>🎮</span>
+          </div>
+          <h3>Gamification</h3>
+          <p>
+            Earn stars, unlock characters, and level up! Every correct sound earns
+            rewards that keep children excited to practice every single day.
+          </p>
+        </div>
+
+        <div class="feature-card fade-up" style="--delay: 0.2s">
+          <div class="feature-icon-wrap" style="--icon-color: #8b5cf6">
+            <span>🤖</span>
+          </div>
+          <h3>AI-Powered Guidance</h3>
+          <p>
+            NeuroBot listens, understands, and responds with real-time feedback —
+            like having a patient, caring speech therapist available 24/7.
+          </p>
+        </div>
+
+        <div class="feature-card fade-up" style="--delay: 0.3s">
+          <div class="feature-icon-wrap" style="--icon-color: #06b6d4">
+            <span>📈</span>
+          </div>
+          <h3>Progress Tracking</h3>
+          <p>
+            Parents and therapists get a clear dashboard showing weekly improvements,
+            session reports, and milestones — full transparency, zero guesswork.
+          </p>
+        </div>
+
+        <div class="feature-card fade-up" style="--delay: 0.4s">
+          <div class="feature-icon-wrap" style="--icon-color: #f59e0b">
+            <span>🛡️</span>
+          </div>
+          <h3>Safe & Child-Friendly</h3>
+          <p>
+            Fully COPPA-compliant. No ads, no external links, no scary content —
+            just a safe digital space designed with children's wellbeing first.
+          </p>
+        </div>
+
+        <div class="feature-card fade-up" style="--delay: 0.5s">
+          <div class="feature-icon-wrap" style="--icon-color: #10b981">
+            <span>👨‍👩‍👧</span>
+          </div>
+          <h3>Parent Dashboard</h3>
+          <p>
+            Parents stay in the loop with session summaries, practice reminders,
+            and tips on how to support their child's journey beyond the app.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GAMES ===================== -->
+  <section class="games section" id="games">
+    <div class="container">
+
+      <div class="section-tag">Play & Learn</div>
+      <h2 class="section-title">Game modes that <span class="gradient-text">make words fun</span></h2>
+      <p class="section-sub">Every game targets specific speech patterns while feeling like pure play.</p>
+
+      <div class="games-grid">
+
+        <div class="game-card fade-up">
+          <div class="game-emoji">🗣️</div>
+          <div class="game-badge">Beginner</div>
+          <h3>Sound Safari</h3>
+          <p>Explore a jungle and name the animals you find. Practice isolated sounds in a colorful, stress-free world.</p>
+          <div class="game-tags">
+            <span>Phoneme practice</span>
+            <span>Listening skills</span>
+          </div>
+        </div>
+
+        <div class="game-card fade-up" style="--delay: 0.1s">
+          <div class="game-emoji">🏗️</div>
+          <div class="game-badge game-badge-mid">Intermediate</div>
+          <h3>Word Builder</h3>
+          <p>Stack blocks to build words. Each block represents a syllable — tap, say it, and watch your tower grow!</p>
+          <div class="game-tags">
+            <span>Syllable sequences</span>
+            <span>Motor planning</span>
+          </div>
+        </div>
+
+        <div class="game-card fade-up" style="--delay: 0.2s">
+          <div class="game-emoji">🌈</div>
+          <div class="game-badge game-badge-adv">Advanced</div>
+          <h3>Story Time</h3>
+          <p>Co-create adventures with NeuroBot by speaking story choices. Build full sentences in an interactive narrative.</p>
+          <div class="game-tags">
+            <span>Full sentences</span>
+            <span>Narrative speech</span>
+          </div>
+        </div>
+
+        <div class="game-card fade-up" style="--delay: 0.3s">
+          <div class="game-emoji">🎵</div>
+          <div class="game-badge">Beginner</div>
+          <h3>Rhythm Runner</h3>
+          <p>Clap and speak to the beat! Rhythm games help develop the timing and coordination needed for fluent speech.</p>
+          <div class="game-tags">
+            <span>Prosody</span>
+            <span>Rhythm & timing</span>
+          </div>
+        </div>
+
+        <div class="game-card fade-up" style="--delay: 0.4s">
+          <div class="game-emoji">🪄</div>
+          <div class="game-badge game-badge-mid">Intermediate</div>
+          <h3>Magic Spells</h3>
+          <p>Cast spells by pronouncing tricky sound combos correctly. The louder and clearer, the bigger the magic!</p>
+          <div class="game-tags">
+            <span>Consonant clusters</span>
+            <span>Volume control</span>
+          </div>
+        </div>
+
+        <div class="game-card fade-up" style="--delay: 0.5s">
+          <div class="game-emoji">🗺️</div>
+          <div class="game-badge game-badge-adv">Advanced</div>
+          <h3>Quest World</h3>
+          <p>Complete speech quests to unlock new regions on a fantasy map. The ultimate challenge for confident speakers.</p>
+          <div class="game-tags">
+            <span>Spontaneous speech</span>
+            <span>Generalization</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NEUROBOT ===================== -->
+  <section class="neurobot section" id="neurobot">
+    <div class="blob blob-nb-1"></div>
+    <div class="blob blob-nb-2"></div>
+    <div class="container">
+
+      <div class="neurobot-inner">
+
+        <!-- Bot showcase -->
+        <div class="nb-bot-showcase fade-up">
+          <div class="nb-bot-ring nb-ring-3"></div>
+          <div class="nb-bot-ring nb-ring-2"></div>
+          <div class="nb-bot-ring nb-ring-1"></div>
+
+          <!-- Big Bot -->
+          <div class="nb-bot">
+            <div class="bot-head">
+              <div class="bot-eyes">
+                <div class="bot-eye big"><div class="bot-pupil"></div></div>
+                <div class="bot-eye big"><div class="bot-pupil"></div></div>
+              </div>
+              <div class="bot-mouth happy"></div>
+              <div class="bot-antenna">
+                <div class="bot-antenna-ball pulse"></div>
+              </div>
+            </div>
+            <div class="bot-body big">
+              <div class="bot-heart big">💜</div>
+            </div>
+          </div>
+
+          <!-- Floating tooltips -->
+          <div class="nb-tooltip nb-tip-1">🎤 Listens & learns</div>
+          <div class="nb-tooltip nb-tip-2">❤️ Always patient</div>
+          <div class="nb-tooltip nb-tip-3">🌟 Celebrates wins</div>
+        </div>
+
+        <!-- Text -->
+        <div class="nb-text fade-up" style="--delay: 0.2s">
+          <div class="section-tag">Meet Your Guide</div>
+          <h2 class="section-title">Say hello to <span class="gradient-text">NeuroBot</span> 👋</h2>
+          <p>
+            NeuroBot is your child's personal AI companion throughout every session.
+            Warm, encouraging, and endlessly patient — NeuroBot never gets tired, never gets frustrated,
+            and always finds something to celebrate.
+          </p>
+          <ul class="nb-list">
+            <li><span>🎯</span> Adapts difficulty in real-time based on your child's performance</li>
+            <li><span>🗣️</span> Uses speech recognition to give instant, accurate feedback</li>
+            <li><span>🎉</span> Celebrates milestones with fun animations and rewards</li>
+            <li><span>🤫</span> Gently redirects without ever making a child feel bad</li>
+            <li><span>📊</span> Silently tracks progress and reports to parents</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Meet NeuroBot in App</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM ===================== -->
+  <section class="team section" id="team">
+    <div class="container">
+
+      <div class="section-tag">The People Behind the Magic</div>
+      <h2 class="section-title">Our <span class="gradient-text">Team</span></h2>
+      <p class="section-sub">Passionate builders working to give every child a voice.</p>
+
+      <div class="team-grid">
+
+        <div class="team-card fade-up">
+          <div class="team-avatar">
+            <!-- Stylized avatar -->
+            <div class="avatar-bg">
+              <div class="avatar-face">
+                <div class="avatar-hair"></div>
+                <div class="avatar-eyes-row">
+                  <div class="avatar-eye"></div>
+                  <div class="avatar-eye"></div>
+                </div>
+                <div class="avatar-smile"></div>
+              </div>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3>Melisa Çöpür</h3>
+            <span class="team-role">Team Leader & Founder</span>
+            <p>
+              Passionate about the intersection of technology and child development.
+              Melisa built NeuroBloom to give every child the chance to find their voice — joyfully.
+            </p>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+              <a href="#" aria-label="Twitter" class="social-link">𝕏</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Join CTA -->
+      <div class="team-join fade-up">
+        <p>🚀 We're growing! Interested in joining the mission?</p>
+        <a href="#contact" class="btn btn-ghost">Get in touch →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+
+      <div class="contact-inner">
+
+        <div class="contact-text fade-up">
+          <div class="section-tag">Let's Talk</div>
+          <h2 class="section-title">Start your child's <span class="gradient-text">journey today</span></h2>
+          <p>
+            Whether you're a parent, therapist, or just curious — we'd love to hear from you.
+            Drop us a message and we'll get back to you within 24 hours.
+          </p>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <span>📧</span>
+              <span>hello@neurobloom.app</span>
+            </div>
+            <div class="contact-info-item">
+              <span>📍</span>
+              <span>Istanbul, Türkiye</span>
+            </div>
+            <div class="contact-info-item">
+              <span>💬</span>
+              <span>Response within 24 hours</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap fade-up" style="--delay: 0.2s">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Sarah Johnson" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="role">I am a…</label>
+              <select id="role" name="role">
+                <option value="">Select your role</option>
+                <option value="parent">Parent / Guardian</option>
+                <option value="therapist">Speech Therapist</option>
+                <option value="educator">Educator</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your child or how we can help…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message 🌸
+            </button>
+
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent! We'll be in touch soon.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-inner">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-icon">🌸</span>
+            <span class="logo-text">Neuro<span class="logo-accent">Bloom</span></span>
+          </a>
+          <p>Turning speech therapy into joyful adventures for children with Childhood Apraxia of Speech.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#neurobot">NeuroBot</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">What is CAS?</a></li>
+            <li><a href="#">Parent Guide</a></li>
+            <li><a href="#">Therapist Portal</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 NeuroBloom. Made with 💙 for every child finding their voice.</p>
+        <p>Designed by <strong>Melisa Çöpür</strong> & the NeuroBloom Team.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
